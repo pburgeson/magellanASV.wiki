@@ -10,3 +10,4 @@
 * Double redundant systems
 * Able to be launched and retrieved by a single person
 * Fits inside a crossover SUV
+* Wingsail for propulsion
