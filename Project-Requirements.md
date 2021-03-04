@@ -11,3 +11,4 @@
 * Able to be launched and retrieved by a single person (needs definition)
 * Fits inside a crossover SUV (needs definition)
 * Wingsail for propulsion (needs definition)
+* Self-righting
