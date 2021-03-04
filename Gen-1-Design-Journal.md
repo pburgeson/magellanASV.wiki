@@ -1,0 +1,2 @@
+# Generation 1 Vehicle Design Journal
+The First Generation vehicle is about getting a functional boat in the water able to operate autonomously.  Initially, an RC boat will be developed and tested.  Then automation stacked on top of that functionality.  This page will be the ongoing design journal for my records and for anyone that wishes to follow the project.  Each entry will be dated and will be put in reverse order.  Updates will likely be sporadic.
